@@ -1,5 +1,7 @@
 # Saída da Caverna
 
+**Exercício de composição.** Como um final muda a sensação de repouso? Ouça primeiro o WAV, acompanhe o MIDI e localize no código as notas que encerram a frase.
+
 Composição musical curta criada em Python com **music21** e renderizada com **FluidSynth**. Esta versão acrescenta uma resposta melódica discreta de violoncelo nos compassos 5–6, criando um diálogo entre duas vozes sem competir com a melodia principal.
 
 ## Resultado musical
