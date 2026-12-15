@@ -8,9 +8,15 @@ Publicar a peça com contracanto em Python, MIDI e WAV.
 
 O README documenta quatro notas do violoncelo nos compassos 5–6 e duração de 24,32 s.
 
+Arquivos conferidos pela API do GitHub em 14/12/2026. Os cabeçalhos MIDI e WAV foram verificados.
+
+- [Python](saida_contracanto.py) · blob `3febc86929216633aacd98276578ff572752afce`
+- [MIDI](saida_contracanto.mid) · blob `6ba9db317e66ea5d1f722412856d326f416e9517`
+- [WAV](saida_contracanto.wav) · blob `0884b81615c99bebcb015a8b161de2fa571cf9b8`
+
 ## Pendente
 
-Conferir os arquivos publicados antes de iniciar outra versão.
+Nenhuma pendência de publicação para esses três arquivos.
 
 ## Bloqueado
 
@@ -18,7 +24,7 @@ Nenhum impedimento documentado para consulta do código.
 
 ## Próximo passo
 
-Comparar os arquivos da seção Arquivos com o conteúdo do repositório.
+Na próxima prática, comparar a versão com violoncelo e a referência sem resposta.
 
 ## Links
 
